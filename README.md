@@ -80,3 +80,20 @@ El autor manifiesta su total disposición a compartir el **diccionario léxico c
 ### Cómo Citar este Trabajo
 
 > Olaco Reséndiz, O. D. (2026). *CIFRAL LAB / PROTOTIPO-MMR v3.2: Núcleo Morfotáctico Generativo (132 Átomos), Validación Estadística y Pruebas de Falsabilidad en el Manuscrito Voynich (Beinecke MS 408)*. Zenodo. https://doi.org/10.5281/zenodo.25101736
+
+---
+
+## 📱 Demostración en Vivo: App Android "Núcleo-132" (Edición Pública v3.2.1) / Live Mobile Demo
+
+Como respaldo visual de la reproducibilidad del paquete público (`nucleo_132_morfemas_v3.2.tsv`), se presentan dos ejecuciones reales sobre el motor móvil **CIFRAL LAB · NÚCLEO-132** (`com.voynich.mmr.nucleo132`), operando exclusivamente con los **132 átomos léxicos públicos** sin diccionarios privados extendidos.
+
+| Folio & Modo / *Mode* | Captura de Pantalla / *Screenshot* | Resultados Verificados / *Verified Metrics* |
+| :--- | :---: | :--- |
+| **Folio `f1r`** (Currier A · Herbal)<br>**Modo:** EVA Directo + Morfotaxis | ![Folio f1r EVA](auditoria_publica/captura_nucleo132_f1r_eva.jpg) | • **Cobertura científica:** `80.0%` (10 tokens)<br>• **Segmentación:** `fachys yk\|al ar ataii\|n sh\|ol sh\|or\|y ctoses y kor sh\|old\|y`<br>• **Salida:** Farmacognosia operativa (*"Iníciese sublimacion de Prima Materia..."*) |
+| **Folio `f78r`** (Currier B · Biológico)<br>**Modo:** Cifral Base 9 + Morfotaxis | ![Folio f78r Base 9](auditoria_publica/captura_nucleo132_f78r_cifral_b9.jpg) | • **Cobertura científica:** `71.4%` (7 tokens)<br>• **Entrada Base 9:** `k278a3 2789 4o51789 4ot789 89 4okB ot9`<br>• **Conversión EVA:** `tshedar shedy qopchedy qotedy dy qokol oty` |
+
+> **Nota técnica:** El indicador en pantalla `Indexados: 165` corresponde a la suma de los **132 átomos léxicos** cargados desde `nucleo_132_morfemas_v3.2.tsv` más los **33 operadores morfotácticos estructurales** codificados nativamente en el núcleo Java de la aplicación.
+>
+> **Technical note:** The on-screen indicator `Indexados: 165` reflects the sum of the **132 lexical atoms** loaded from `nucleo_132_morfemas_v3.2.tsv` plus **33 structural morphotactic operators** natively hardcoded in the application's Java engine.
+
+🔗 **Paquete verificado y citable en Zenodo (v3.2.1):** [`10.5281/zenodo.25224658`](https://doi.org/10.5281/zenodo.25224658) · **DOI Conceptual (todas las versiones):** [`10.5281/zenodo.25101736`](https://doi.org/10.5281/zenodo.25101736)
